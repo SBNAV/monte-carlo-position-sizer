@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Coverage
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# pytest
+.pytest_cache/
+pytest-cache-files-*/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local data and private scripts
+*.csv
+prepare_trade_log.py
+TESTING_GUIDE.md
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
